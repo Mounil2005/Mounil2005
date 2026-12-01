@@ -70,6 +70,14 @@ Eastern Uttar Pradesh has 2.5 million registered rural water sources and under 2
 
 ---
 
+## Freelance & Client Work
+
+- **[Aatithya Restaurant](https://www.aatithyarestaurant.com/)** (Jamnagar, Gujarat) — website with menu by cuisine, gallery, events, one-tap call and directions, and local SEO.
+- **[Sadbhav Hospital](https://www.sadbhavhospitaljamnagar.com/)** (Jamnagar, Gujarat) — website for a pulmonary and critical care hospital, with emergency call, WhatsApp appointment booking, and local SEO.
+- **[AI-Powered 2D Animation](https://drive.google.com/file/d/1EIkVRcg7SF57SKOr-lMCxRd4yIBLWnjk/view?usp=sharing)** — a complete 10-minute animated film in Gujarati, concept to final cut, with AI voiceover and multilingual support.
+
+---
+
 ## Projects
 
 **[IMPRINT](https://www.imprint.codes/) &nbsp;·&nbsp; [Source](https://github.com/Mounil2005/imprint)**
@@ -109,14 +117,6 @@ Competitive programming tracker syncing activity from LeetCode, Codeforces, Code
 End-to-end UI test framework on the Page Object Model. Explicit waits, headless runs, HTML reports, and CI that runs the full suite on every push.
 
 `Python` `Selenium 4` `pytest` `Page Object Model` `webdriver-manager` `pytest-html` `GitHub Actions` `CI/CD`
-
----
-
-## Freelance & Client Work
-
-- **[Aatithya Restaurant](https://www.aatithyarestaurant.com/)** (Jamnagar, Gujarat) — website with menu by cuisine, gallery, events, one-tap call and directions, and local SEO.
-- **[Sadbhav Hospital](https://www.sadbhavhospitaljamnagar.com/)** (Jamnagar, Gujarat) — website for a pulmonary and critical care hospital, with emergency call, WhatsApp appointment booking, and local SEO.
-- **[AI-Powered 2D Animation](https://drive.google.com/file/d/1EIkVRcg7SF57SKOr-lMCxRd4yIBLWnjk/view?usp=sharing)** — a complete 10-minute animated film in Gujarati, concept to final cut, with AI voiceover and multilingual support.
 
 ---
 
