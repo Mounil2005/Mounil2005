@@ -9,8 +9,8 @@
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=Mounil2005&label=Profile%20Views&color=6E40C9&style=flat" alt="profile views" />
   &nbsp;
-  <a href="https://mounil-k.vercel.app">
-    <img src="https://img.shields.io/badge/Portfolio-mounil--k.vercel.app-14b8a6?style=flat&logo=vercel&logoColor=white" />
+  <a href="https://mounilkankhara.com">
+    <img src="https://img.shields.io/badge/Portfolio-mounilkankhara.com-14b8a6?style=flat&logo=vercel&logoColor=white" />
   </a>
   &nbsp;
   <a href="https://linkedin.com/in/mounil-kankhara-ab90122a4">
@@ -46,7 +46,7 @@ Four publications across NLP, federated learning, computer vision, and privacy-p
 | [**Privacy-Preserving ECG Classification via Federated Learning** (FedDefender)](https://link.springer.com/chapter/10.1007/978-3-032-10753-4_34) | ICDSA 2025 | Published |
 | **MAGLFormer: Unified Transformer for Image Restoration** | SSIC 2025 | Accepted |
 | **Federated Learning for Remote Sensing Image Analysis** | Book Chapter | In press |
-| **Hybrid GIS-IoT-ML Framework for Intelligent Drinking Water Management** (HydroGIS-ML) | IEEE 2026 | Accepted |
+| **Hybrid GIS-IoT-ML Framework for Intelligent Drinking Water Management** (HydroGIS-ML) | IC3 2026 | Accepted |
 
 Full record: [ORCID · 0009-0002-3836-4590](https://orcid.org/0009-0002-3836-4590)
 
@@ -54,9 +54,9 @@ Full record: [ORCID · 0009-0002-3836-4590](https://orcid.org/0009-0002-3836-459
 
 ## Experience
 
-**Software Developer Intern** &nbsp;·&nbsp; [Autellia Technology](https://autellia.com) &nbsp;·&nbsp; `Sep 2025 – May 2026 · Remote`
+**Software Developer Intern** &nbsp;·&nbsp; [Autellia Technology](https://autellia.com) &nbsp;·&nbsp; `Mar 2026 – May 2026 · Remote`
 
-Frontend built from scratch. Sanity.io CMS modeled so the team edits content without touching code. Data flow cleaned up and the whole thing deployed to production on the company domain. One production site, real clients looking at it every day.
+The company's official website, end to end. Frontend built from scratch. Sanity.io CMS modeled so the team edits content without touching code. Data flow cleaned up and the whole thing deployed to production on the company domain. One production site, real clients looking at it every day.
 
 `Next.js` `React` `TypeScript` `Sanity.io` `Content Modeling` `Tailwind CSS` `Responsive Design` `SEO` `GoDaddy` `DNS & Deployment`
 
@@ -64,7 +64,7 @@ Frontend built from scratch. Sanity.io CMS modeled so the team edits content wit
 
 **Research Intern** &nbsp;·&nbsp; IIIT Allahabad &nbsp;·&nbsp; `Jan 2026 – Feb 2026`
 
-Eastern Uttar Pradesh has 2.5 million registered rural water sources and under 29% of them have been formally tested. Under Dr. Saurabh Mishra at an Institute of National Importance, built **HydroGIS-ML** — IoT telemetry and Sentinel-2 satellite data fused into a GIS risk score, then a stacked Random Forest + XGBoost ensemble (explained with SHAP) that ranks which untested sources to test next. The allocation algorithm finds 89% of contaminated sources with 53% fewer tests than random sampling. Funded under CST-UP Project No. CST/D-1240, Department of Science & Technology, Government of Uttar Pradesh.
+Eastern Uttar Pradesh has 2.5 million registered rural water sources and under 29% of them have been formally tested. Under Dr. Saurabh Mishra at an Institute of National Importance, built **HydroGIS-ML** — IoT telemetry and Sentinel-2 satellite data fused into a GIS risk score, then a stacked Random Forest + XGBoost ensemble (explained with SHAP) that ranks which untested sources to test next. The allocation algorithm finds 89% of contaminated sources with 53% fewer tests than random sampling, at 91.3% accuracy and 0.963 AUC-ROC. Funded under CST-UP Project No. CST/D-1240, Department of Science & Technology, Government of Uttar Pradesh.
 
 `Python` `scikit-learn` `XGBoost` `SHAP` `GIS / MCDA` `Sentinel-2` `IoT Telemetry` `Ensemble Learning`
 
@@ -90,7 +90,7 @@ When infrastructure breaks, it doesn't send one alert — it sends four hundred.
 
 **[CausalOCPM](https://causalocpm-mit-research-conclave.vercel.app/) &nbsp;·&nbsp; [Source](https://github.com/Mounil2005/causalocpm-mit-research-conclave)**
 
-Process mining that answers "why," not just "what happened." Bridges object-centric event logs and structural causal models — discovers the DAG with the PC algorithm, closes backdoor paths, and runs counterfactual policy simulations you can actually act on. First public tool to unify OCPM, causal discovery, SCM fitting, and counterfactual simulation in one pipeline. 🥈 2nd place · MIT Research Conclave 2026 (₹12,000).
+Process mining that answers "why," not just "what happened." Bridges object-centric event logs and structural causal models — discovers the DAG with the PC algorithm, closes backdoor paths, and runs counterfactual policy simulations you can actually act on. First public tool to unify OCPM, causal discovery, SCM fitting, and counterfactual simulation in one pipeline. 🥇 1st place · COMMIT FOR GOOD 2026 · 🥈 2nd place · MIT Research Conclave 2026 (₹12,000).
 
 `Python` `Streamlit` `pm4py` `causal-learn` `DoWhy` `Double ML` `SHAP` `Cerebras LLM`
 
@@ -109,6 +109,14 @@ Competitive programming tracker syncing activity from LeetCode, Codeforces, Code
 End-to-end UI test framework on the Page Object Model. Explicit waits, headless runs, HTML reports, and CI that runs the full suite on every push.
 
 `Python` `Selenium 4` `pytest` `Page Object Model` `webdriver-manager` `pytest-html` `GitHub Actions` `CI/CD`
+
+---
+
+## Freelance & Client Work
+
+- **[Aatithya Restaurant](https://www.aatithyarestaurant.com/)** (Jamnagar, Gujarat) — website with menu by cuisine, gallery, events, one-tap call and directions, and local SEO.
+- **[Sadbhav Hospital](https://www.sadbhavhospitaljamnagar.com/)** (Jamnagar, Gujarat) — website for a pulmonary and critical care hospital, with emergency call, WhatsApp appointment booking, and local SEO.
+- **[AI-Powered 2D Animation](https://drive.google.com/file/d/1EIkVRcg7SF57SKOr-lMCxRd4yIBLWnjk/view?usp=sharing)** — a complete 10-minute animated film in Gujarati, concept to final cut, with AI voiceover and multilingual support.
 
 ---
 
@@ -150,9 +158,15 @@ End-to-end UI test framework on the Page Object Model. Explicit waits, headless 
 
 A small central team sits between the student body and every company hiring from campus — coordinating JDs, eligibility lists, interview panels, shortlists, and offer rollouts end-to-end.
 
-Other roles: Community Manager, ACM Club &nbsp;·&nbsp; Treasurer, WikiClubTech MUJ &nbsp;·&nbsp; Student Convenor, SSIC 2025 &nbsp;·&nbsp; Logistics lead for two Wikimedia events (100+ participants each).
+Other roles: Community Manager, ACM Club &nbsp;·&nbsp; Treasurer, WikiClubTech MUJ &nbsp;·&nbsp; Student Convenor, SSIC 2025 &nbsp;·&nbsp; Convenor & Logistics Lead, Road to Wiki and Pixel to Product (100+ participants each) &nbsp;·&nbsp; Organizer, InnovateX 2.0, MANTHAN, and Engineers to Visionaries (2025).
 
-**Recognition:** 🥈 2nd place (₹30,000) — [AlertLens](https://alertlens-inky.vercel.app/) at the HPE Synergy 2026 Hackathon &nbsp;·&nbsp; 🥈 2nd place (₹12,000) — [CausalOCPM](https://causalocpm-mit-research-conclave.vercel.app/) at the MIT Research Conclave 2026.
+**Recognition:**
+
+- 🥇 1st place — [CausalOCPM](https://causalocpm-mit-research-conclave.vercel.app/) at COMMIT FOR GOOD 2026 (AI × Open Source × Public Good)
+- 🥈 2nd place (₹30,000) — [AlertLens](https://alertlens-inky.vercel.app/) at the HPE Synergy 2026 Hackathon
+- 🥈 2nd place (₹12,000) — [CausalOCPM](https://causalocpm-mit-research-conclave.vercel.app/) at the MIT Research Conclave 2026
+- 🥉 3rd place (₹25,000) — Nexus AI Ops at the Ensylon AIOps Challenge 2026, among 65+ teams in a 24-hour hackathon (derived from AlertLens, built with Team Space-X)
+- One of five MUJ students selected for Road to Wiki, Cohort 2
 
 > Most of what's on this page started the same way: something needed doing, nobody was quite sure how, and I said I'd figure it out. A placement drive, a hackathon for a hundred people, a codebase I'd never seen. Same answer every time.
 
@@ -243,7 +257,7 @@ Other roles: Community Manager, ACM Club &nbsp;·&nbsp; Treasurer, WikiClubTech 
 ## Connect
 
 <p align="center">
-  <a href="https://mounil-k.vercel.app">
+  <a href="https://mounilkankhara.com">
     <img src="https://img.shields.io/badge/Portfolio-14b8a6?style=for-the-badge&logo=vercel&logoColor=white" />
   </a>
   &nbsp;
