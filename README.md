@@ -216,14 +216,18 @@ Other roles: Community Manager, ACM Club &nbsp;·&nbsp; Treasurer, WikiClubTech 
 | Year | Certification | |
 |------|--------------|---|
 | 2018 | Trinity College London · Communication Skills | |
-| 2024 | Oracle · Database Programming with SQL | [View](https://drive.google.com/file/d/1pJyPxLZXSj83dZT7RrhQmMqQtpaZ1Y1A/view?usp=sharing) |
+| 2024 | Oracle · Database Foundations · Database Programming with SQL | [View](https://drive.google.com/file/d/1pJyPxLZXSj83dZT7RrhQmMqQtpaZ1Y1A/view?usp=sharing) |
 | 2025 | Google AI Essentials | [View](https://drive.google.com/file/d/1i_C5xkhEyOxFoUvl-OvFiUos8ZHvubH5/view?usp=sharing) |
 | 2026 | NVIDIA · AI on Jetson Nano | [View](https://drive.google.com/file/d/1TWZo8HOOrbUM78oeUTGXM0LaoW3zonjd/view?usp=sharing) |
 | 2026 | Qualcomm · Model-to-App Development | [View](https://drive.google.com/file/d/1PQWE9voDkPXfIdLfANa334eKyZV2bRSU/view?usp=sharing) |
 | 2026 | Cisco · Introduction to Modern AI | [View](https://drive.google.com/file/d/1RMa_wpl2nWmgxPat1aW0HaMfvXcdM7ZF/view?usp=sharing) |
+| 2026 | SAP · Production Planning (PP) | |
 | 2026 | SAP Analytics Cloud · Exploring | [View](https://drive.google.com/file/d/1DbkqYx3ijzQO-dQtLVaeW3T6TrtjQEc-/view?usp=sharing) |
 | 2026 | SAP Analytics Cloud · Designing Stories | [View](https://drive.google.com/file/d/1z8EA0ocJHrue8iIsPmYeitAIslwtqlSv/view?usp=sharing) |
 | 2026 | SAP Analytics Cloud · Manual Planning | [View](https://drive.google.com/file/d/1rulDYQ-yrO-iN72Z7ZBFmIr33Nc-h2xo/view?usp=sharing) |
+| 2026 | AWS · Solution Architect: Cloud First Steps | [View](https://drive.google.com/file/d/130NkQWWzg_3QsOmL9Ucr6aNpnqYl3x8h/view?usp=sharing) |
+| 2026 | AWS · Solution Architect: Cloud Computing Essentials | [View](https://drive.google.com/file/d/1gs7xYR339ItWT5W5564wqHnlPr3nNPUg/view?usp=sharing) |
+| 2026 | AWS · Solution Architect: Fundamentals of Architecting | [View](https://drive.google.com/file/d/1Gu3lScWvjIZLWrWdLlLvYyTgp-p8qEDZ/view?usp=sharing) |
 
 ---
 
