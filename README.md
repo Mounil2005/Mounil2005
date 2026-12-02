@@ -36,6 +36,17 @@ I work across AI/ML research, open source contribution, and software engineering
 
 ---
 
+## Hackathon & Competition Wins
+
+| | Event | Project | Prize |
+|---|-------|---------|-------|
+| 🥇 | **COMMIT FOR GOOD 2026** · AI × Open Source × Public Good | [CausalOCPM](https://causalocpm-mit-research-conclave.vercel.app/) | **1st place** |
+| 🥈 | **HPE Synergy 2026 Hackathon** | [AlertLens](https://alertlens-inky.vercel.app/) | **2nd place · ₹30,000** |
+| 🥈 | **MIT Research Conclave 2026** | [CausalOCPM](https://causalocpm-mit-research-conclave.vercel.app/) | **2nd place · ₹12,000** |
+| 🥉 | **Ensylon AIOps Challenge 2026** · 65+ teams, 24 hours | Nexus AI Ops (with Team Space-X) | **3rd place · ₹25,000** |
+
+---
+
 ## Research
 
 Four publications across NLP, federated learning, computer vision, and privacy-preserving ML.
@@ -80,27 +91,31 @@ Eastern Uttar Pradesh has 2.5 million registered rural water sources and under 2
 
 ## Projects
 
-**[IMPRINT](https://www.imprint.codes/) &nbsp;·&nbsp; [Source](https://github.com/Mounil2005/imprint)**
+**[CausalOCPM](https://causalocpm-mit-research-conclave.vercel.app/) &nbsp;·&nbsp; [Source](https://github.com/Mounil2005/causalocpm-mit-research-conclave)**
 
-Paste a URL or a GitHub repo. Imprint crawls it, fingerprints the DOM and the code, and scores how much of it was machine-generated — pattern detection, custom scoring heuristics, and a verdict you're welcome to argue with.
+Process mining that answers "why," not just "what happened." Bridges object-centric event logs and structural causal models — discovers the DAG with the PC algorithm, closes backdoor paths, and runs counterfactual policy simulations you can actually act on. First public tool to unify OCPM, causal discovery, SCM fitting, and counterfactual simulation in one pipeline.
 
-`Next.js` `TypeScript` `Playwright` `Tailwind CSS` `Docker` `DOM Analysis` `Heuristic Scoring` `Web Crawling` `Vercel`
+> 🥇 **1st place · COMMIT FOR GOOD 2026** &nbsp;·&nbsp; 🥈 **2nd place · MIT Research Conclave 2026** (₹12,000)
+
+`Python` `Streamlit` `pm4py` `causal-learn` `DoWhy` `Double ML` `SHAP` `Cerebras LLM`
 
 ---
 
 **[AlertLens](https://alertlens-inky.vercel.app/) &nbsp;·&nbsp; [Source](https://github.com/Mounil2005/HPE--HACKATHON-ALERT-CORRELATION-DEDUPLICATION)**
 
-When infrastructure breaks, it doesn't send one alert — it sends four hundred. AlertLens fingerprints them, vectorises with TF-IDF, and clusters on a time window with DBSCAN until what's left is the handful of incidents that actually happened, each with a root cause, a risk score, and a blast radius. 🥈 2nd place · HPE Synergy 2026 Hackathon (₹30,000).
+When infrastructure breaks, it doesn't send one alert — it sends four hundred. AlertLens fingerprints them, vectorises with TF-IDF, and clusters on a time window with DBSCAN until what's left is the handful of incidents that actually happened, each with a root cause, a risk score, and a blast radius.
+
+> 🥈 **2nd place · HPE Synergy 2026 Hackathon** (₹30,000) &nbsp;·&nbsp; 🥉 **3rd place · Ensylon AIOps Challenge 2026** (₹25,000) with its derivative, Nexus AI Ops
 
 `Python` `FastAPI` `Next.js` `TypeScript` `scikit-learn` `DBSCAN` `TF-IDF` `Cerebras LLM`
 
 ---
 
-**[CausalOCPM](https://causalocpm-mit-research-conclave.vercel.app/) &nbsp;·&nbsp; [Source](https://github.com/Mounil2005/causalocpm-mit-research-conclave)**
+**[IMPRINT](https://www.imprint.codes/) &nbsp;·&nbsp; [Source](https://github.com/Mounil2005/imprint)**
 
-Process mining that answers "why," not just "what happened." Bridges object-centric event logs and structural causal models — discovers the DAG with the PC algorithm, closes backdoor paths, and runs counterfactual policy simulations you can actually act on. First public tool to unify OCPM, causal discovery, SCM fitting, and counterfactual simulation in one pipeline. 🥇 1st place · COMMIT FOR GOOD 2026 · 🥈 2nd place · MIT Research Conclave 2026 (₹12,000).
+Paste a URL or a GitHub repo. Imprint crawls it, fingerprints the DOM and the code, and scores how much of it was machine-generated — pattern detection, custom scoring heuristics, and a verdict you're welcome to argue with.
 
-`Python` `Streamlit` `pm4py` `causal-learn` `DoWhy` `Double ML` `SHAP` `Cerebras LLM`
+`Next.js` `TypeScript` `Playwright` `Tailwind CSS` `Docker` `DOM Analysis` `Heuristic Scoring` `Web Crawling` `Vercel`
 
 ---
 
@@ -121,6 +136,8 @@ End-to-end UI test framework on the Page Object Model. Explicit waits, headless 
 ---
 
 ## Open Source
+
+> A selection of the repositories I contribute to. I've contributed to more than what's listed here — see my [GitHub profile](https://github.com/Mounil2005) for the full picture.
 
 **Hiero** &nbsp;·&nbsp; Open-source distributed ledger SDKs &nbsp;·&nbsp; `Junior Committer · hiero-sdk-python`
 
@@ -160,15 +177,7 @@ A small central team sits between the student body and every company hiring from
 
 Other roles: Community Manager, ACM Club &nbsp;·&nbsp; Treasurer, WikiClubTech MUJ &nbsp;·&nbsp; Student Convenor, SSIC 2025 &nbsp;·&nbsp; Convenor & Logistics Lead, Road to Wiki and Pixel to Product (100+ participants each) &nbsp;·&nbsp; Organizer, InnovateX 2.0, MANTHAN, and Engineers to Visionaries (2025).
 
-**Recognition:**
-
-- 🥇 1st place — [CausalOCPM](https://causalocpm-mit-research-conclave.vercel.app/) at COMMIT FOR GOOD 2026 (AI × Open Source × Public Good)
-- 🥈 2nd place (₹30,000) — [AlertLens](https://alertlens-inky.vercel.app/) at the HPE Synergy 2026 Hackathon
-- 🥈 2nd place (₹12,000) — [CausalOCPM](https://causalocpm-mit-research-conclave.vercel.app/) at the MIT Research Conclave 2026
-- 🥉 3rd place (₹25,000) — Nexus AI Ops at the Ensylon AIOps Challenge 2026, among 65+ teams in a 24-hour hackathon (derived from AlertLens, built with Team Space-X)
-- One of five MUJ students selected for Road to Wiki, Cohort 2
-
-> Most of what's on this page started the same way: something needed doing, nobody was quite sure how, and I said I'd figure it out. A placement drive, a hackathon for a hundred people, a codebase I'd never seen. Same answer every time.
+**Recognition:** see [Hackathon & Competition Wins](#hackathon--competition-wins) above. Also one of five MUJ students selected for Road to Wiki, Cohort 2.
 
 ---
 
